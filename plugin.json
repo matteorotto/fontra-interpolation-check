@@ -1,0 +1,7 @@
+{
+  "name": "Controlla interpolazione",
+  "description": "Dice subito se un glifo si interpola e, se no, cosa non corrisponde tra i master e dove: punti in più o in meno, tratti dritti e curvi, punto iniziale, direzione, ordine dei contorni, componenti e ancore. Clic su un problema: va nel master giusto e seleziona i punti.",
+  "version": "1.0.0",
+  "init": "interpolation-check.js",
+  "function": "start"
+}
